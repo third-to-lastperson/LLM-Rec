@@ -80,3 +80,9 @@ dataset/dataset.tar.gz
 exp/data/
 exp/data_world/
 exp/data_material/
+
+# ============================================================
+# diy_dataset 里的大文件（> 5MB）— 跟队友私下互通
+# ============================================================
+diy_dataset/general/data_world.jsonl
+diy_dataset/material/data_item.jsonl
