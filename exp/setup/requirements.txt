@@ -1,0 +1,45 @@
+# ============================================================
+# LLM-Rec 训练环境依赖清单
+# ============================================================
+# Python 3.11 + CUDA 12.6 + torch 2.7.1
+#
+# ⚠️ torch 三个包必须从 PyTorch 官方 index 装，不能用 pypi：
+#   pip install --index-url https://download.pytorch.org/whl/cu126 -r requirements.txt
+# 否则会装到 CPU 版 torch
+# ============================================================
+
+# ---- PyTorch (CUDA 12.6) ----
+torch==2.7.1+cu126
+torchvision==0.22.1+cu126
+torchaudio==2.7.1+cu126
+sympy==1.13.3
+
+# ---- 推理加速 ----
+# flash-attn：2.7.4+ 需要 glibc 2.32+，老系统（glibc 2.31）要源码编译
+# setup.sh 第 5 步会自动处理
+# pip install https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1+cu12torch2.7cxx11abiTRUE-cp311-cp311-linux_x86_64.whl
+flash-attn==2.8.4
+
+# ---- LLM 训练 ----
+liger-kernel==0.8.0
+transformers==5.6.0
+tokenizers==0.22.2
+accelerate==1.11.0
+peft==0.18.1
+datasets==4.0.0
+sentencepiece==0.2.1
+protobuf==7.35.1
+trl==0.25.0
+
+# ---- 数据处理 ----
+numpy==2.4.6
+pandas==2.3.3
+pyarrow==24.0.0
+
+# ---- 监控 / 工具 ----
+tensorboard==2.21.0
+tqdm==4.68.3
+
+# ---- 下载加速 ----
+hf_transfer==0.1.9
+huggingface-hub>=0.36

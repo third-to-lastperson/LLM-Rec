@@ -1,0 +1,20 @@
+name: llmrec
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - pyarrow=24.0.0
+  - tqdm=4.68.3
+  # 编译器（编译 flash-attn 用）
+  - cuda-nvcc=12.9
+  - ninja
+  # C++ 工具链
+  - gcc_linux-64
+  - gxx_linux-64
+  - cmake
