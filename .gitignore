@@ -61,3 +61,22 @@ Thumbs.db
 *.swo
 .vscode/
 .idea/
+
+# ============================================================
+# 大数据文件（> 50MB，GitHub 推荐限制）
+# ============================================================
+# dataset/ 里 4 个 100MB+ jsonl + dataset.tar.gz + 懂用户.jsonl
+dataset/懂推荐1.jsonl
+dataset/懂推荐2.jsonl
+dataset/懂推荐3.jsonl
+dataset/懂推荐4.jsonl
+dataset/懂用户.jsonl
+dataset/dataset.tar.gz
+# 注意：dataset/懂物料part1-7.jsonl (1-2MB each) 保留
+
+# ============================================================
+# 训练数据切分（可以从 dataset/ + diy_dataset/ 重建）
+# ============================================================
+exp/data/
+exp/data_world/
+exp/data_material/
